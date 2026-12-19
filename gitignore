@@ -1,0 +1,68 @@
+# ============================================
+# Geberehub .gitignore
+# Java / NetBeans (Ant) / Tomcat / SQLite
+# ============================================
+
+# --- Build output ---
+build/
+dist/
+**/build/
+**/dist/
+*.class
+*.war
+*.ear
+*.log
+hs_err_pid*
+
+# --- NetBeans (keep project.xml/project.properties, ignore machine-specific files) ---
+nbproject/private/
+**/nbproject/private/
+nbbuild/
+nbdist/
+nbactions*.xml
+nb-configuration.xml
+.nb-gradle/
+
+# --- Other IDEs ---
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+*.swp
+*~
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# --- SQLite temporary files (farmhub.db itself is tracked) ---
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite-journal
+test-farmhub.db
+
+# --- Runtime user uploads (demo images live in demo-assets/) ---
+Source_Code/uploads/
+
+# --- Secrets and local configuration ---
+.env
+*.env
+*.pem
+*.key
+*.keystore
+*.jks
+local.properties
+
+# --- Tomcat runtime ---
+work/
+temp/
+catalina.base/
+
+# --- Office temp files created while editing documentation ---
+~$*
+.~lock.*#
