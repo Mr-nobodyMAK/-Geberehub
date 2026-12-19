@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-label="Fresh Vegetables">
+  <defs>
+    <linearGradient id="bgVeg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e8f5e9"/>
+      <stop offset="100%" stop-color="#c8e6c9"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="280" fill="url(#bgVeg)"/>
+  <circle cx="200" cy="140" r="88" fill="#a5d6a7" opacity="0.45"/>
+  <!-- Tomato -->
+  <circle cx="155" cy="155" r="42" fill="#e53935"/>
+  <ellipse cx="142" cy="140" rx="10" ry="6" fill="#ff8a80" opacity="0.55" transform="rotate(-25 142 140)"/>
+  <path d="M155 113 c-8 -12 -20 -10 -22 -4 c10 2 16 7 22 10 c6 -3 12 -8 22 -10 c-2 -6 -14 -8 -22 4z" fill="#2e7d32"/>
+  <!-- Carrot -->
+  <path d="M210 112 L272 198 C276 204 268 210 262 204 L192 132 C188 122 198 108 210 112Z" fill="#fb8c00"/>
+  <path d="M196 118 c-10 -18 -20 -22 -24 -18 c6 8 12 16 18 22 c-2 -14 2 -26 8 -28 c4 8 4 18 2 26 c8 -10 18 -14 22 -8 c-8 6 -16 10 -26 6z" fill="#388e3c"/>
+  <!-- Leafy greens -->
+  <ellipse cx="242" cy="116" rx="28" ry="18" fill="#43a047" transform="rotate(20 242 116)"/>
+  <path d="M222 108 Q242 116 262 124" stroke="#1b5e20" stroke-width="2.5" fill="none"/>
+</svg>

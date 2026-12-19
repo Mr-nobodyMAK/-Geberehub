@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-label="Farm Produce">
+  <defs>
+    <linearGradient id="bgDef" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#edf7f0"/>
+      <stop offset="100%" stop-color="#d2ebd9"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="280" fill="url(#bgDef)"/>
+  <circle cx="200" cy="140" r="84" fill="#a8d8b7" opacity="0.45"/>
+  <path d="M200 72 C240 100 250 156 200 206 C150 156 160 100 200 72Z" fill="#2e7d32"/>
+  <path d="M200 84 L200 212" stroke="#e8f5e9" stroke-width="4" stroke-linecap="round"/>
+  <path d="M200 132 L226 112 M200 158 L174 138" stroke="#e8f5e9" stroke-width="3" stroke-linecap="round"/>
+</svg>

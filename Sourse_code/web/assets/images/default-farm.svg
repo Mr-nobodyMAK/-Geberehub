@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" role="img" aria-label="Default Farm Cover">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8f5e9"/>
+      <stop offset="100%" stop-color="#c8e6c9"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="280" fill="url(#sky)"/>
+  <circle cx="388" cy="68" r="34" fill="#f4b942" opacity="0.85"/>
+  <path d="M0 198 Q120 142 250 186 T480 172 L480 280 L0 280 Z" fill="#52b788"/>
+  <path d="M0 222 Q160 176 320 214 T480 202 L480 280 L0 280 Z" fill="#2d6a4f"/>
+  <!-- Barn -->
+  <polygon points="145,190 145,134 195,102 245,134 245,190" fill="#c97a2b"/>
+  <polygon points="135,138 195,96 255,138 245,146 195,110 145,146" fill="#8c4f19"/>
+  <rect x="178" y="150" width="34" height="40" fill="#fef3e2"/>
+  <line x1="178" y1="150" x2="212" y2="190" stroke="#8c4f19" stroke-width="2.5"/>
+  <line x1="212" y1="150" x2="178" y2="190" stroke="#8c4f19" stroke-width="2.5"/>
+</svg>

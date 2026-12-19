@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-label="Poultry and Eggs">
+  <defs>
+    <linearGradient id="bgPoultry" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fdf4eb"/>
+      <stop offset="100%" stop-color="#f7dfca"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="280" fill="url(#bgPoultry)"/>
+  <circle cx="200" cy="140" r="88" fill="#ecc7a1" opacity="0.45"/>
+  <!-- Nest / Basket -->
+  <path d="M118 165 Q200 225 282 165 Q268 212 200 212 Q132 212 118 165Z" fill="#a67c52"/>
+  <!-- Eggs -->
+  <ellipse cx="166" cy="154" rx="26" ry="34" fill="#fff8ee" stroke="#d8bfa3" stroke-width="2" transform="rotate(-12 166 154)"/>
+  <ellipse cx="204" cy="144" rx="28" ry="36" fill="#f2d3b1" stroke="#c8a27b" stroke-width="2"/>
+  <ellipse cx="238" cy="156" rx="25" ry="33" fill="#fffaf3" stroke="#d8bfa3" stroke-width="2" transform="rotate(14 238 156)"/>
+</svg>
